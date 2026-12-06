@@ -33,11 +33,11 @@ const projectsData: ProjectData[] = [
   },
   {
     num: "03",
-    title: "Chef Class",
-    link: "https://chefclass-yddj.vercel.app/",
-    imgCol1Top: "/projects/chef_class_2.png",
-    imgCol1Bottom: "/projects/chef_class_3.png",
-    imgCol2: "/projects/chef_class_1.png",
+    title: "The BRGR Malaysia",
+    link: "https://the-brgr-malaysia.vercel.app/",
+    imgCol1Top: "/projects/the_brgr_2.png",
+    imgCol1Bottom: "/projects/the_brgr_3.png",
+    imgCol2: "/projects/the_brgr_1.png",
   },
 ];
 
